@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-02 11:15:57 UTC
+Última verificação: 2026-12-02 16:22:42 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 01/12/2026 — BYD chega a 160 mil carros em Camaçari e quase triplica quadro de funcionários em nove meses
+
+*imprensa · Metro1*
+
+Fábrica opera 24 horas por dia, tem 10 mil empregados diretos e prevê dobrar a capacidade anual para 300 mil veículos na próxima fase de expansão ...
+
+[Abrir matéria](https://www.metro1.com.br/noticias/bahia/192289,byd-chega-a-160-mil-carros-em-camacari-e-quase-triplica-quadro-de-funcionarios-em-nove-meses)
 
 ---
 
