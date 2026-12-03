@@ -1,7 +1,27 @@
 {
-  "atualizado_em": "2026-12-02T16:22:42Z",
+  "atualizado_em": "2026-12-03T15:16:29Z",
   "assunto": "BYD Song Pro flex (linha 2027) — lançamento no Brasil",
   "itens": [
+    {
+      "id": "2026-12-02-byd-soma-160-mil-carros-na-bahia-e-chega-a-10",
+      "data": "2026-12-02",
+      "tipo": "imprensa",
+      "peso": "alta",
+      "titulo": "BYD soma 160 mil carros na Bahia e chega a 10 mil funcionários em Camaçari",
+      "resumo": "Montadora chinesa opera em três turnos, prepara novos modelos e tem plano de expansão para 600 mil veículos por ano ...",
+      "fonte": "Veja",
+      "link": "https://veja.abril.com.br/coluna/giro-pelo-oriente/byd-soma-160-mil-carros-na-bahia-e-chega-a-10-mil-funcionarios-em-camacari/"
+    },
+    {
+      "id": "2026-12-01-byd-song-pro-2027-faz-16-6-km-l-em-teste-ganh",
+      "data": "2026-12-01",
+      "tipo": "imprensa",
+      "peso": "media",
+      "titulo": "BYD Song Pro 2027 faz 16,6 km/l em teste, ganha motor flex e desafia Corolla Cross e Haval H6",
+      "resumo": "BYD Song Pro Flex 2027 tem até 219 cv, autonomia combinada de 1.105 km e preços a partir de R$ 176.990 na venda direta. Confira consumo e equipamentos.",
+      "fonte": "Opetroleo",
+      "link": "https://opetroleo.com.br/byd-song-pro-2027-faz-166-km-l-em-teste-ganha-motor-flex-e-desafia-corolla-cross-e-haval-h6/"
+    },
     {
       "id": "2026-12-01-byd-chega-a-160-mil-carros-em-camacari-e-quas",
       "data": "2026-12-01",

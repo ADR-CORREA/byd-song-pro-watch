@@ -1,10 +1,30 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-02 16:22:42 UTC
+Última verificação: 2026-12-03 15:16:29 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 02/12/2026 — BYD soma 160 mil carros na Bahia e chega a 10 mil funcionários em Camaçari
+
+*imprensa · Veja*
+
+Montadora chinesa opera em três turnos, prepara novos modelos e tem plano de expansão para 600 mil veículos por ano ...
+
+[Abrir matéria](https://veja.abril.com.br/coluna/giro-pelo-oriente/byd-soma-160-mil-carros-na-bahia-e-chega-a-10-mil-funcionarios-em-camacari/)
+
+---
+
+## 01/12/2026 — BYD Song Pro 2027 faz 16,6 km/l em teste, ganha motor flex e desafia Corolla Cross e Haval H6
+
+*imprensa · Opetroleo*
+
+BYD Song Pro Flex 2027 tem até 219 cv, autonomia combinada de 1.105 km e preços a partir de R$ 176.990 na venda direta. Confira consumo e equipamentos.
+
+[Abrir matéria](https://opetroleo.com.br/byd-song-pro-2027-faz-166-km-l-em-teste-ganha-motor-flex-e-desafia-corolla-cross-e-haval-h6/)
 
 ---
 
