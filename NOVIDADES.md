@@ -1,10 +1,30 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-03 20:41:34 UTC
+Última verificação: 2026-12-04 21:09:28 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 04/12/2026 — BYD Song Pro ganha corte de 15% e fica mais barato que o Tracker
+
+*imprensa · Vrum*
+
+Com redução de mais de R$ 28 mil, o SUV híbrido plug-in oferece muito mais espaço e tecnologia custando menos que o rival compacto da Chevrolet ...
+
+[Abrir matéria](https://www.vrum.com.br/bom-negocio/2026/12/7549230-byd-song-pro-ganha-corte-de-15-e-fica-mais-barato-que-o-tracker.html)
+
+---
+
+## 04/12/2026 — Fábrica da BYD em Camaçari passa de 10 mil funcionários e 160 mil carros produzidos
+
+*imprensa · Epicgeek*
+
+Fábrica da BYD em Camaçari (BA) supera 10 mil funcionários, opera 24 horas e já produziu cerca de 160 mil carros. Veja capacidade e modelos.
+
+[Abrir matéria](https://epicgeek.com.br/byd-camacari-10-mil-funcionarios-160-mil-carros/)
 
 ---
 

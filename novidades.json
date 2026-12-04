@@ -1,7 +1,27 @@
 {
-  "atualizado_em": "2026-12-03T20:41:34Z",
+  "atualizado_em": "2026-12-04T21:09:28Z",
   "assunto": "BYD Song Pro flex (linha 2027) — lançamento no Brasil",
   "itens": [
+    {
+      "id": "2026-12-04-byd-song-pro-ganha-corte-de-15-e-fica-mais-ba",
+      "data": "2026-12-04",
+      "tipo": "imprensa",
+      "peso": "media",
+      "titulo": "BYD Song Pro ganha corte de 15% e fica mais barato que o Tracker",
+      "resumo": "Com redução de mais de R$ 28 mil, o SUV híbrido plug-in oferece muito mais espaço e tecnologia custando menos que o rival compacto da Chevrolet ...",
+      "fonte": "Vrum",
+      "link": "https://www.vrum.com.br/bom-negocio/2026/12/7549230-byd-song-pro-ganha-corte-de-15-e-fica-mais-barato-que-o-tracker.html"
+    },
+    {
+      "id": "2026-12-04-fabrica-da-byd-em-camacari-passa-de-10-mil-fu",
+      "data": "2026-12-04",
+      "tipo": "imprensa",
+      "peso": "media",
+      "titulo": "Fábrica da BYD em Camaçari passa de 10 mil funcionários e 160 mil carros produzidos",
+      "resumo": "Fábrica da BYD em Camaçari (BA) supera 10 mil funcionários, opera 24 horas e já produziu cerca de 160 mil carros. Veja capacidade e modelos.",
+      "fonte": "Epicgeek",
+      "link": "https://epicgeek.com.br/byd-camacari-10-mil-funcionarios-160-mil-carros/"
+    },
     {
       "id": "2026-12-03-byd-chega-a-160-mil-carros-feitos-na-bahia-e-",
       "data": "2026-12-03",
