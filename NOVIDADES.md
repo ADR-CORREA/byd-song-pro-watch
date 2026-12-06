@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-06 01:52:19 UTC
+Última verificação: 2026-12-06 20:53:44 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 06/12/2026 — BYD Song Pro Flex ou Song Plus? Veja o que muda entre os SUVs separados por R$ 50 mil
+
+*imprensa · Opetroleo*
+
+Compare o BYD Song Pro GS Flex 2027 com o Song Plus 2027 e descubra as diferenças de preço, potência, autonomia, tecnologia e equipamentos.
+
+[Abrir matéria](https://opetroleo.com.br/byd-song-pro-flex-ou-song-plus-veja-o-que-muda-entre-os-suvs-separados-por-r-50-mil/)
 
 ---
 
