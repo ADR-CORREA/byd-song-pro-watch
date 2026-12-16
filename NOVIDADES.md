@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-16 09:18:53 UTC
+Última verificação: 2026-12-16 21:22:02 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 16/12/2026 — Fábrica da BYD em Camaçari é a maior da América Latina
+
+*imprensa · Carros*
+
+Manifestação de trabalhadores chineses expõe problemas nas obras do complexo, que já alcançou 160 mil veículos produzidos ...
+
+[Abrir matéria](https://carros.ig.com.br/2026-12-16/fabrica-da-byd-em-camacari-e-a-maior-da-america-latina.html)
 
 ---
 
