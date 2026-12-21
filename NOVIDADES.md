@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-20 23:47:44 UTC
+Última verificação: 2026-12-21 21:16:00 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 21/12/2026 — Song Pro 2027 vira flex, mas BYD criou um problema dentro de casa | Avaliação
+
+*imprensa · Automaistv*
+
+Um dos carros híbridos mais vendidos do Brasil, BYD Song Pro 2027 tem tudo que se espera de um SUV dessa categoria?
+
+[Abrir matéria](https://www.automaistv.com.br/avaliacao/byd-song-pro-2027-flex-avaliacao/)
 
 ---
 
