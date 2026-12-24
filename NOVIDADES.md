@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-24 00:43:02 UTC
+Última verificação: 2026-12-24 19:12:48 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 24/12/2026 — BYD Song Pro tem desconto de R$ 28,5 mil e sai por R$ 161.490
+
+*promocao · Autoo*
+
+SUV híbrido plug-in perdeu 58% do volume mensal de emplacamentos entre agosto e novembro; versão flex também está em promoção ...
+
+[Abrir matéria](https://www.autoo.com.br/byd-song-pro-tem-desconto-de-r-285-mil-e-sai-por-r-161490/)
 
 ---
 
