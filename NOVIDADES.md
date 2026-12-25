@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-25 00:38:11 UTC
+Última verificação: 2026-12-25 18:58:00 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 25/12/2026 — BYD Song Pro Flex recebe novo preço para PCD e fica até R$ 31 mil mais barato em dezembro de 2026
+
+*imprensa · Mundodoautomovelparapcd*
+
+SUV híbrido plug-in da BYD segue disponível nas versões GL e GS para pessoas com deficiência com isenção de IPI e bonificação.
+
+[Abrir matéria](https://mundodoautomovelparapcd.com.br/byd-song-pro-para-pcd-em-dezembro-de-2026/)
 
 ---
 
