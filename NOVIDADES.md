@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-26 00:29:48 UTC
+Última verificação: 2026-12-26 17:49:28 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 26/12/2026 — Teste BYD Song Pro flex: 5 razões para comprar e 5 para pensar bem
+
+*imprensa · Autoesporte*
+
+Depois de 1.200 km entre cidade e estrada, SUV híbrido se destaca por espaço, consumo e conforto, mas ainda tem pontos a melhorar ...
+
+[Abrir matéria](https://autoesporte.globo.com/carros/testes-de-carros/review/2026/12/teste-byd-song-pro-flex-5-razoes-para-comprar-e-5-para-pensar-bem.ghtml)
 
 ---
 
