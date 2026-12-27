@@ -1,10 +1,20 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-26 23:57:36 UTC
+Última verificação: 2026-12-27 18:13:19 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 27/12/2026 — BYD EM CAMAÇARI PRODUZIU 160 MIL VEÍCULOS EM 2026 E ANUNCIA NOVOS MODELOS
+
+*imprensa · Bahiaeconomica*
+
+A BYD em Camaçari produziu 160 mil veículos em 2026 e anuncia novos modelos para ampliar sua linha de produção.
+
+[Abrir matéria](https://bahiaeconomica.com.br/bahia-invest/byd-em-camacari-produziu-160-mil-veiculos-em-2026-e-anuncia-novos-modelos-215175)
 
 ---
 
