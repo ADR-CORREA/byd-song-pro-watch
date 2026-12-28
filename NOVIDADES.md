@@ -1,10 +1,30 @@
 # Novidades — BYD Song Pro flex 2027
 
-Última verificação: 2026-12-28 00:11:26 UTC
+Última verificação: 2026-12-28 22:56:33 UTC
 
 Página completa (com marcação de lido): https://adr-correa.github.io/byd-song-pro-watch/
 
 BYD Vega Macapá: (91) 99302-7475 — Belém: (91) 99160-3645
+
+---
+
+## 28/12/2026 — BYD Song Pro custa menos que o Corolla Cross de entrada, e 1.000 km mostram outra diferença
+
+*imprensa · Otempo*
+
+Os dois SUVs médios têm preços próximos na tabela Fipe, mas o consumo oficial do Inmetro separa o híbrido plug-in da BYD do Toyota flex.
+
+[Abrir matéria](https://www.otempo.com.br/autotempo/2026/12/28/byd-song-pro-custa-menos-que-o-corolla-cross-de-entrada-e-1-000-km-mostram-outra-diferenca)
+
+---
+
+## 28/12/2026 — BYD Song Pro 2027 estreia motor flex, roda até 72 km sem gasolina e ganha nova suspensão
+
+*imprensa · Opetroleo*
+
+Conheça o BYD Song Pro 2027, SUV híbrido flex com até 72 km de autonomia elétrica, nova suspensão, mais tecnologia e preço promocional de R$ 176.990 ...
+
+[Abrir matéria](https://opetroleo.com.br/byd-song-pro-2027-estreia-motor-flex-roda-ate-72-km-sem-gasolina-e-ganha-nova-suspensao/)
 
 ---
 
